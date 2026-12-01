@@ -1,0 +1,7 @@
+# Local environment variables
+.env
+
+.DS_Store
+
+# Ignore node_modules folders no matter where they are in the tree
+node_modules/

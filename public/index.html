@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="David Pordomingo, ingeniero de software. Contacto por correo y LinkedIn.">
+  <meta name="theme-color" content="#122321">
+  <title>David Pordomingo · Ingeniero de software</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: system-ui, sans-serif;
+      background: #122321;
+      color: #f5f2e8;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      background: radial-gradient(ellipse at 90% 10%, #21403a, transparent 60%);
+    }
+
+    main {
+      width: min(48rem, calc(100% - 3rem));
+      padding-block: 4rem;
+    }
+
+    .role {
+      margin: 0 0 1.25rem;
+      color: #b7d7c8;
+      font: 0.875rem/1.5 ui-monospace, monospace;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font: 400 clamp(3rem, 9vw, 7rem)/0.99 Georgia, serif;
+      letter-spacing: -0.055em;
+    }
+
+    .intro {
+      max-width: 35ch;
+      margin: 1.75rem 0 2.5rem;
+      color: #d1e1d8;
+      font-size: clamp(1rem, 2.2vw, 1.25rem);
+      line-height: 1.6;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .links a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 3rem;
+      box-sizing: border-box;
+      padding: 0.65rem 1.2rem;
+      border: 1px solid #7a9a8b;
+      border-radius: 0.4rem;
+      color: inherit;
+      font-weight: 650;
+      text-decoration: none;
+    }
+
+    .links .primary {
+      background: #c8edd8;
+      border-color: #c8edd8;
+      color: #122321;
+    }
+
+    .links a:hover {
+      text-decoration: underline;
+      text-underline-offset: 0.22em;
+    }
+
+    a:focus-visible {
+      outline: 2px solid #f5f2e8;
+      outline-offset: 4px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="role">Ingeniero de software</p>
+    <h1>David<br>Pordomingo</h1>
+    <p class="intro">Me gusta desarrollar software cerca de quienes lo usan. Si quieres hablar, escríbeme.</p>
+    <div class="links">
+      <a class="primary" href="mailto:david.pordomingo.f@gmail.com">Escríbeme</a>
+      <a href="https://www.linkedin.com/in/dpordomingo/">Ver mi LinkedIn</a>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "name": "hello",
+  "version": "0.0.1",
+  "description": "This is me",
+  "author": "David Pordomingo",
+  "license": "MIT",
+  "homepage": "https://davidpordomingo.com",
+  "assets": {
+    "directory": "./public"
+  },
+  "scripts": {
+    "deploy": "wrangler deploy"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dpordomingo/hello.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dpordomingo/hello/issues"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
